@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chinellato Construcciones | Estructuras Metálicas e Industriales</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container navbar">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-hard-hat"></i> CHINELLATO <span>CONSTRUCCIONES</span>
+            </a>
+            
+            <nav>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#stock">Catálogo y Stock</a></li>
+                    <li><a href="#pedido">Hacer Pedido</a></li>
+                </ul>
+            </nav>
+            
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container hero-content">
+            <h1>SOLIDEZ Y CALIDAD EN ESTRUCTURAS METÁLICAS</h1>
+            <p>Especialistas en la fabricación y montaje de tinglados, galpones industriales, techos de viviendas y comercialización de materiales de construcción de primera calidad.</p>
+            <div class="hero-buttons">
+                <a href="#pedido" class="btn btn-primary">Cotizar Proyecto</a>
+                <a href="#stock" class="btn btn-dark">Ver Materiales</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicios" class="section services">
+        <div class="container">
+            <h2 class="section-title center">Nuestros Servicios</h2>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-industry"></i></div>
+                    <h3>Galpones Industriales</h3>
+                    <p>Diseño, cálculo, fabricación y montaje de galpones y naves industriales llave en mano.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-warehouse"></i></div>
+                    <h3>Tinglados Metálicos</h3>
+                    <p>Estructuras de alma llena o reticuladas para usos agrícolas, comerciales o depósitos.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-house-chimney"></i></div>
+                    <h3>Techos de Viviendas</h3>
+                    <p>Cubiertas metálicas residenciales con aislación térmica de última generación.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-hammer"></i></div>
+                    <h3>Venta de Materiales</h3>
+                    <p>Comercialización directa de chapas, perfiles, tubos estructurales y aislantes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stock / Materials Section -->
+    <section id="stock" class="section stock">
+        <div class="container">
+            <h2 class="section-title center">Materiales y Stock en Tiempo Real</h2>
+            
+            <div class="stock-filters" id="stock-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="chapas">Chapas</button>
+                <button class="filter-btn" data-filter="perfiles">Perfiles C</button>
+                <button class="filter-btn" data-filter="tubos">Tubos Estructurales</button>
+                <button class="filter-btn" data-filter="aislantes">Aislantes</button>
+            </div>
+            
+            <div class="stock-grid" id="stock-grid">
+                <!-- Items generated via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Order / Quote Section -->
+    <section id="pedido" class="section order">
+        <div class="container">
+            <div class="order-container">
+                <div class="order-info">
+                    <h2 class="section-title">Inicie su Proyecto</h2>
+                    <h3>Presupuestos y Pedidos</h3>
+                    <p>Complete el formulario para solicitar una cotización formal de su proyecto, o para realizar un pedido de materiales. Nuestro equipo técnico se pondrá en contacto a la brevedad.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <strong>Dirección:</strong><br>
+                                Bernardo de Irigoyen, Santa Fe
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <div>
+                                <strong>WhatsApp Ventas:</strong><br>
+                                +54 9 3466 XXXXXX
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-brands fa-facebook"></i>
+                            <div>
+                                <strong>Facebook:</strong><br>
+                                @ChinellatoConstrucciones
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="order-form">
+                    <form id="quote-form">
+                        <div class="form-group">
+                            <label for="name">Nombre Completo / Empresa *</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Teléfono / WhatsApp *</label>
+                            <input type="tel" id="phone" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="type">Tipo de Consulta *</label>
+                            <select id="type" class="form-control" required>
+                                <option value="">Seleccione una opción...</option>
+                                <option value="galpon">Presupuesto Galpón/Tinglado</option>
+                                <option value="techo">Presupuesto Techo Vivienda</option>
+                                <option value="materiales">Pedido de Materiales</option>
+                                <option value="otro">Otras consultas</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="details">Detalles del Pedido (Medidas, cantidades, etc.)</label>
+                            <textarea id="details" class="form-control" placeholder="Ej: Necesito cotizar 50 chapas acanaladas cincalum C25 de 6 metros..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Enviar Solicitud</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Chinellato Construcciones. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
